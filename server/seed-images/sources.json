@@ -1,0 +1,125 @@
+{
+  "_readme": "Photos fetched by \"npm run images\". Each entry is {slug, commons: \"File:...\"} for Wikimedia Commons (author and licence are looked up automatically) or {slug, url, credit, license, source} for any other free-licence photo. The slug must match a product slug (see IMAGE_GUIDE.md).",
+  "images": [
+    {
+      "slug": "lotus-pond-nakshi-kantha-throw",
+      "title": "Lotus Pond Nakshi Kantha Throw",
+      "commons": "File:Nakshi kantha (Flower motif).JPG"
+    },
+    {
+      "slug": "village-fair-story-kantha",
+      "title": "Village Fair Story Kantha",
+      "commons": "File:Kantha (Quilt) LACMA AC1994.131.1.jpg"
+    },
+    {
+      "slug": "indigo-kantha-cushion-cover-pair",
+      "title": "Indigo Kantha Cushion Cover (pair)",
+      "commons": "File:Nakshi kantha1.JPG"
+    },
+    {
+      "slug": "baby-kantha-swaddle",
+      "title": "Baby Kantha Swaddle",
+      "commons": "File:Baby Kantha.jpg"
+    },
+    {
+      "slug": "kantha-stitch-table-runner",
+      "title": "Kantha Stitch Table Runner",
+      "commons": "File:Kantha border1.JPG"
+    },
+    {
+      "slug": "kantha-patchwork-jacket",
+      "title": "Kantha Patchwork Jacket",
+      "commons": "File:Modern Naksi kantha.jpg"
+    },
+    {
+      "slug": "dhakai-jamdani-midnight-indigo",
+      "title": "Dhakai Jamdani, Midnight Indigo",
+      "commons": "File:Blue jamdani.JPG"
+    },
+    {
+      "slug": "half-silk-jamdani-sindoor-red",
+      "title": "Half-Silk Jamdani, Sindoor Red",
+      "commons": "File:Jamdani Saree 2014.jpg"
+    },
+    {
+      "slug": "cotton-jamdani-monsoon-grey",
+      "title": "Cotton Jamdani, Monsoon Grey",
+      "commons": "File:Jamdani display at BSCIC Jamdani palli, Narayanganj 2.jpg"
+    },
+    {
+      "slug": "tangail-cotton-saree-paddy-green",
+      "title": "Tangail Cotton Saree, Paddy Green",
+      "commons": "File:Jamdani display at BSCIC Jamdani palli, Narayanganj 3.jpg"
+    },
+    {
+      "slug": "jamdani-dupatta-ivory",
+      "title": "Jamdani Dupatta, Ivory",
+      "commons": "File:Dhaka Sari Fabric 1.jpg"
+    },
+    {
+      "slug": "padma-clay-water-matka",
+      "title": "Padma Clay Water Matka",
+      "commons": "File:The traditional pottery of Bangladesh 704.jpg"
+    },
+    {
+      "slug": "shakher-hari-painted-pot",
+      "title": "Shakher Hari Painted Pot",
+      "commons": "File:Pottery art of Bangladesh.jpg"
+    },
+    {
+      "slug": "terracotta-wall-tile-rickshaw",
+      "title": "Terracotta Wall Tile, Rickshaw",
+      "commons": "File:Kantajew Temple-Terracotta 4.jpg"
+    },
+    {
+      "slug": "terracotta-tea-set-6-cups",
+      "title": "Terracotta Tea Set (6 cups)",
+      "commons": "File:Terra kota.JPG"
+    },
+    {
+      "slug": "clay-diya-set-12",
+      "title": "Clay Diya Set (12)",
+      "commons": "File:Bengal Pottery.jpg"
+    },
+    {
+      "slug": "golden-jute-tote",
+      "title": "Golden Jute Tote",
+      "commons": "File:Jute Bag.JPG"
+    },
+    {
+      "slug": "kansa-thala-dinner-plate",
+      "title": "Kansa Thala Dinner Plate",
+      "commons": "File:A buyer in a bell-metal shop in Dhaka, 2015.jpg"
+    },
+    {
+      "slug": "brass-dhunuchi-incense-burner",
+      "title": "Brass Dhunuchi Incense Burner",
+      "commons": "File:Bengali brass dhunachi.jpg"
+    },
+    {
+      "slug": "bamboo-pendant-lamp",
+      "title": "Bamboo Pendant Lamp",
+      "commons": "File:Bamboo crafts seller.jpg"
+    },
+    {
+      "slug": "painted-palm-leaf-hand-fan-pair",
+      "title": "Painted Palm-leaf Hand Fan (pair)",
+      "commons": "File:A collection of Bangladeshi hand fans..jpg"
+    },
+    {
+      "slug": "sylhet-single-estate-black-tea-250g",
+      "title": "Sylhet Single-Estate Black Tea (250g)",
+      "commons": "File:Tea Garden Srimongol Sylhet Bangladesh 4.JPG"
+    },
+    {
+      "slug": "nakshi-pitha-gift-box",
+      "title": "Nakshi Pitha Gift Box",
+      "commons": "File:Nokshi pitha 01.jpg"
+    },
+    {
+      "slug": "hand-painted-rickshaw-art-panel",
+      "title": "Hand-painted Rickshaw Art Panel",
+      "commons": "File:Detail of Ricksha - Sylhet - Bangladesh (12988245665).jpg"
+    }
+  ]
+}

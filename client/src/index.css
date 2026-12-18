@@ -1,0 +1,112 @@
+@import "tailwindcss";
+@import "@fontsource-variable/anek-bangla/wdth.css";
+@import "@fontsource-variable/instrument-sans/wdth.css";
+
+/* ── Design tokens ────────────────────────────────────────────────
+   Indigo ink (Bengal indigo dye), mustard field (Dor-Dam accent),
+   sindoor red (deal badges only), paddy green (success),
+   monsoon-mist base with white tiles.                               */
+@theme {
+  --color-ink: #1C2340;
+  --color-ink-2: #3A4266;
+  --color-ink-3: #6B7190;
+  --color-mist: #EEF1EC;
+  --color-mist-2: #E2E7E0;
+  --color-paper: #FFFFFF;
+  --color-line: #D8DDD6;
+  --color-mustard: #E8B321;
+  --color-mustard-soft: #FBF1D3;
+  --color-sindoor: #D7263D;
+  --color-sindoor-soft: #FBE3E6;
+  --color-paddy: #2F6B3F;
+  --color-paddy-soft: #E1EEE3;
+
+  --font-display: "Anek Bangla Variable", system-ui, sans-serif;
+  --font-sans: "Instrument Sans Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-tile: 28px;
+  --radius-tile-sm: 20px;
+}
+
+@layer base {
+  html { background: var(--color-mist); color: var(--color-ink); }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; min-height: 100dvh; }
+  h1, h2, h3, h4 { font-family: var(--font-display); font-stretch: 112%; letter-spacing: -0.01em; line-height: 1.05; }
+  ::selection { background: var(--color-mustard); color: var(--color-ink); }
+  :focus-visible { outline: 3px solid var(--color-mustard); outline-offset: 2px; border-radius: 10px; }
+  input, select, textarea { font: inherit; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+/* ── Bento building blocks ───────────────────────────────────────── */
+@utility tile {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-tile);
+}
+@utility tile-sm {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-tile-sm);
+}
+/* The one elevated surface per screen (hero product / active card) */
+@utility lift {
+  box-shadow: 0 1px 0 rgba(28, 35, 64, 0.04), 0 18px 40px -22px rgba(28, 35, 64, 0.35);
+}
+/* Kantha running stitch: reserved for everything Dor-Dam */
+@utility stitch {
+  border: 2px dashed var(--color-mustard);
+}
+@utility num {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+  font-stretch: 100%;
+}
+
+/* ── Form + button primitives ────────────────────────────────────── */
+@layer components {
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    height: 2.75rem; padding: 0 1.25rem; border-radius: 999px;
+    font-weight: 600; font-size: 0.95rem; white-space: nowrap;
+    transition: background-color .15s, color .15s, transform .1s;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .btn-primary { background: var(--color-ink); color: #fff; }
+  .btn-primary:hover:not(:disabled) { background: var(--color-ink-2); }
+  .btn-mustard { background: var(--color-mustard); color: var(--color-ink); }
+  .btn-mustard:hover:not(:disabled) { background: #d9a514; }
+  .btn-ghost { background: transparent; color: var(--color-ink); border: 1px solid var(--color-line); }
+  .btn-ghost:hover:not(:disabled) { background: var(--color-mist); }
+  .btn-danger { background: var(--color-sindoor-soft); color: var(--color-sindoor); }
+  .btn-sm { height: 2.25rem; padding: 0 0.9rem; font-size: 0.85rem; }
+
+  .field { display: flex; flex-direction: column; gap: 0.35rem; }
+  .field > span { font-size: 0.85rem; font-weight: 600; color: var(--color-ink-2); }
+  .input {
+    height: 2.75rem; width: 100%; padding: 0 0.95rem; border-radius: 14px;
+    background: var(--color-mist); border: 1px solid transparent; color: var(--color-ink);
+  }
+  textarea.input { height: auto; padding: 0.7rem 0.95rem; }
+  .input:focus { outline: none; background: #fff; border-color: var(--color-ink); }
+  .input::placeholder { color: var(--color-ink-3); }
+
+  .chip {
+    display: inline-flex; align-items: center; gap: 0.35rem; height: 1.75rem; padding: 0 0.7rem;
+    border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+  }
+}
+
+@keyframes pop { from { transform: scale(.96); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.animate-pop { animation: pop .18s ease-out; }
+
+/* Printable receipts: hide site chrome, keep the order content */
+@media print {
+  header, footer, .no-print, [role="status"] { display: none !important; }
+  html, body { background: #fff !important; }
+  .tile, .tile-sm { border-color: #ccc; box-shadow: none !important; break-inside: avoid; }
+  main { padding: 0 !important; max-width: none !important; }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "haat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Haat: a full-stack artisan marketplace with live Dor-Dam price negotiation",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "seed": "npm run seed --prefix server",
+    "test": "npm test --prefix server",
+    "backup": "npm run backup --prefix server",
+    "loadtest": "npm run loadtest --prefix server",
+    "images": "npm run images --prefix server",
+    "images:guide": "npm run images:guide --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

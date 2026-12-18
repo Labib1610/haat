@@ -6,27 +6,42 @@
 
 Haat (Bangla for *village market*) lets buyers browse kantha quilts, Jamdani sarees, terracotta, jute, brass, shital pati, rickshaw art, leather, hill-tracts weaves and pantry goods straight from the workshops that make them. Buyers can message the maker, pay online and track every parcel. Its headline feature, **Dor-Dam**, brings village-market haggling online: buyers propose a price, and the seller (or their automatic assistant) answers in real time. **Haat Together** lets friends buy as a group for a lower price, and buyers can follow workshops, save items and share them.
 
+## 🌐 Live demo
+
+**https://haat-jaf5.onrender.com**
+
+| Role | Email | Password |
+|---|---|---|
+| Buyer | `customer@haat.test` | `Password123!` |
+| Seller | `seller@haat.test` | `Password123!` |
+| Admin | `admin@haat.test` | `Password123!` |
+
+Pay with the demo card `4242 4242 4242 4242` (any future date, any CVC).
+
+> Hosted on Render's free plan: the first visit after a quiet spell can take about a minute while the server wakes up, and the demo data resets to the original shop whenever the server restarts.
+
 ![Home page](docs/screenshots/01-home.jpg)
 
 ---
 
 ## Contents
 
-1. [Headline feature: Dor-Dam](#headline-feature-dor-dam-দরদাম)
-2. [Features](#features)
-3. [Social features: connecting buyers and makers](#social-features-connecting-buyers-and-makers)
-4. [Tech stack](#tech-stack)
-5. [Quick start (3 commands)](#quick-start)
-6. [Detailed setup guide](#detailed-setup-guide)
-7. [Adding real product photos](#adding-real-product-photos)
-8. [Demo accounts and test cards](#demo-accounts-and-test-cards)
-9. [Project structure](#project-structure)
-10. [Available scripts](#available-scripts)
-11. [How it works](#how-it-works)
-12. [Testing and performance](#testing-and-performance)
-13. [Deployment](#deployment)
-14. [Troubleshooting](#troubleshooting)
-15. [Screenshots](#screenshots)
+1. [Live demo](#-live-demo)
+2. [Headline feature: Dor-Dam](#headline-feature-dor-dam-দরদাম)
+3. [Features](#features)
+4. [Social features: connecting buyers and makers](#social-features-connecting-buyers-and-makers)
+5. [Tech stack](#tech-stack)
+6. [Quick start (3 commands)](#quick-start)
+7. [Detailed setup guide](#detailed-setup-guide)
+8. [Adding real product photos](#adding-real-product-photos)
+9. [Demo accounts and test cards](#demo-accounts-and-test-cards)
+10. [Project structure](#project-structure)
+11. [Available scripts](#available-scripts)
+12. [How it works](#how-it-works)
+13. [Testing and performance](#testing-and-performance)
+14. [Deployment](#deployment)
+15. [Troubleshooting](#troubleshooting)
+16. [Screenshots](#screenshots)
 
 ---
 
@@ -334,7 +349,7 @@ Run from the repository root:
 | Command | What it does |
 |---|---|
 | `npm run setup` | Install all dependencies, create `server/.env`, seed demo data |
-| `npm run install:all` | Install dependencies only (used by hosting build steps) |
+| `npm run install:all` | Install dependencies only, including build tools, even when `NODE_ENV=production` (used by hosting build steps) |
 | `npm run dev` | API on :4000 and web app on :5173, both with live reload |
 | `npm run seed` | Reset the database to the demo marketplace |
 | `npm test` | Run the end-to-end API test suite (uses a throwaway database) |
